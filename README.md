@@ -2,4 +2,4 @@ small go image uploader
 
 Chatterino settings: 
 
-![](https://segs.lol/9Glx94)
+![](https://kappalol.com/9Glx94)
